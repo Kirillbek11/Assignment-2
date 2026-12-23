@@ -96,3 +96,7 @@ To verify the results, use the debugger and set breakpoints after important inst
 During this assignment, I learned how x86-64 registers are organized and how smaller registers are connected to larger ones. I also learned how different addressing modes allow programs to access memory and array elements.
 
 The most challenging part was understanding the difference between signed overflow and unsigned carry, as well as how changing smaller registers affects their larger counterparts. Bitwise operations helped me understand how individual bits can be manipulated efficiently. These concepts are useful for low-level programming, debugging, and understanding processor behavior.
+[Data and bss sections](docs/screenshots/code_01_data_bss.png)
+![Registers and addressing code](docs/screenshots/code_02_registers_addressing.png)
+![Flags and bitwise code](docs/screenshots/code_03_flags_bitwise.png)
+![Debugger at program start](docs/screenshots/debug_start_02.png)
